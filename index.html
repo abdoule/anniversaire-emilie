@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joyeux anniversaire Emilie ❤️</title>
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif;color:#3d2530;overflow:hidden}
+    body{background:radial-gradient(circle at top,#fff7fb 0,#ffe0eb 38%,#ffd3e3 70%,#fff8f0 100%)}
+    .hearts{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}.heart{position:absolute;top:-35px;color:rgba(190,45,95,.38);animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.08}}
+    main{position:relative;z-index:2;height:100vh;display:flex;align-items:center;justify-content:center;padding:22px 14px;text-align:center}
+    .scene{width:min(960px,100%);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+    h1{font-size:clamp(40px,9vw,82px);margin:0 0 8px;color:#9b224d;line-height:.95;text-shadow:0 8px 30px rgba(155,34,77,.15)}
+    .subtitle{font-size:clamp(17px,4vw,23px);margin:0 0 28px;color:#6d3149}.hint{margin-top:18px;font-size:18px;color:#7c2546;animation:pulse 1.2s infinite}.hint span{font-size:24px}@keyframes pulse{50%{transform:scale(1.06);opacity:.72}}
+    .envelope-area{width:min(430px,86vw);height:300px;position:relative;margin-top:10px;cursor:pointer;transition:.8s ease;z-index:5}.envelope-area.shake{animation:shake .75s infinite}@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-2deg)}40%{transform:rotate(2deg)}60%{transform:rotate(-1.5deg)}80%{transform:rotate(1.5deg)}}
+    .envelope{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:360px;max-width:88vw;height:220px;background:#f0a0b7;border-radius:0 0 20px 20px;box-shadow:0 25px 65px rgba(95,20,48,.25);overflow:hidden}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#ffd0dd,#e987a5)}.env-left,.env-right{position:absolute;bottom:0;width:0;height:0;border-top:110px solid transparent;border-bottom:110px solid #ee9ab2}.env-left{left:0;border-right:180px solid transparent}.env-right{right:0;border-left:180px solid transparent}.env-front{position:absolute;bottom:0;left:0;width:100%;height:125px;background:linear-gradient(160deg,#f3aac0,#e985a5);clip-path:polygon(0 0,50% 70%,100% 0,100% 100%,0 100%);z-index:4}.flap{position:absolute;top:0;left:0;width:100%;height:120px;background:linear-gradient(180deg,#f9bdcc,#e88ba8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s ease;z-index:6}.seal{position:absolute;left:50%;top:103px;transform:translateX(-50%);z-index:8;background:#b62d5c;color:#fff;width:58px;height:52px;border-radius:50% 50% 45% 45%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 10px 20px rgba(120,20,50,.22)}
+    .open .flap{transform:rotateX(180deg);z-index:1}.open .seal{opacity:0;transition:.4s}.click-text{position:absolute;left:50%;bottom:-46px;transform:translateX(-50%);white-space:nowrap;color:#8b2249;font-weight:bold}.open .click-text{opacity:0}.hidden-title{opacity:0;transform:translateY(-25px);transition:.7s}
+    .big-photo{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(67,16,38,.35);backdrop-filter:blur(6px);padding:22px;cursor:pointer}.big-photo.show{display:flex}.photo-card{width:min(520px,88vw);background:#fff;padding:12px 12px 55px;border-radius:22px;box-shadow:0 30px 90px rgba(60,10,30,.35);transform:translateY(70px) scale(.35) rotate(-8deg);opacity:0;animation:photoOut .85s forwards}.photo-card img{width:100%;height:min(66vh,620px);object-fit:cover;border-radius:15px}.photo-card .caption{position:absolute;left:0;right:0;bottom:30px;font-size:20px;color:#7c2546;text-align:center}.big-photo.show .photo-card{animation:photoOut .85s forwards}.big-photo.leave .photo-card{animation:photoLeave .45s forwards}@keyframes photoOut{to{opacity:1;transform:translateY(0) scale(1) rotate(var(--rot, -4deg))}}@keyframes photoLeave{to{opacity:0;transform:translateY(-60px) scale(.92) rotate(5deg)}}.tap{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(155,34,77,.75);padding:12px 18px;border-radius:999px;font-weight:bold;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+    .letter-paper{position:fixed;z-index:18;top:50%;left:50%;width:min(850px,92vw);max-height:88vh;overflow:auto;background:#fffaf2 url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="80" height="80"%3E%3Cfilter id="n"%3E%3CfeTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="80" height="80" filter="url(%23n)" opacity=".055"/%3E%3C/svg%3E');border-radius:20px;padding:clamp(24px,5vw,54px);box-shadow:0 30px 95px rgba(80,20,45,.25);border:1px solid rgba(130,72,45,.15);text-align:left;opacity:0;pointer-events:none;transform:translate(-50%,35vh) scale(.28);}
+    .letter-paper.show{pointer-events:auto;animation:paperFromEnvelope 1.25s forwards}@keyframes paperFromEnvelope{0%{opacity:0;transform:translate(-50%,35vh) scale(.28) rotate(5deg)}60%{opacity:1;transform:translate(-50%,-55%) scale(.9) rotate(-2deg)}100%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}}
+    .letter-paper h2{text-align:center;color:#9b224d;font-size:clamp(30px,6vw,48px);margin:0 0 25px}.typed{line-height:1.75;font-size:clamp(17px,3vw,20px);white-space:pre-wrap;min-height:1.3em}.signature{line-height:1.75;font-size:26px;white-space:pre-wrap;text-align:right;color:#9b224d;margin-top:20px}.music{margin-top:28px;text-align:center;display:none}.music.show{display:block}.player{margin:18px auto 0;max-width:720px;border-radius:18px;overflow:hidden;box-shadow:0 15px 42px rgba(80,20,45,.14)}iframe{width:100%;height:220px;border:0}.final{margin:35px auto 0;text-align:center;font-size:clamp(28px,6vw,52px);color:#9b224d;font-weight:bold;display:none}.final.show{display:block}.replay{display:none;margin:24px auto 0;padding:14px 22px;border:0;border-radius:999px;background:#b62d5c;color:white;font-weight:bold;font-size:16px;box-shadow:0 14px 35px rgba(80,20,45,.18);cursor:pointer}.replay.show{display:block}.hidden-music{position:fixed;width:1px;height:1px;left:-9999px;top:-9999px;opacity:0;pointer-events:none}
+    .ending-photo{display:none;text-align:center;margin-top:35px}.ending-photo.show{display:block}.ending-photo img{max-width:280px;width:100%;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.15)}.ending-photo p{font-size:22px;color:#9b224d;margin-top:15px}
+    @media(max-width:650px){.envelope-area{height:260px}.envelope{width:305px;height:188px}.env-left,.env-right{border-top-width:94px;border-bottom-width:94px}.env-left{border-right-width:152px}.env-right{border-left-width:152px}.env-front{height:108px}.flap{height:104px}.seal{top:88px}.photo-card img{height:min(62vh,520px)}iframe{height:190px}}
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+  <main>
+    <div class="scene">
+      <h1 id="title">Joyeux anniversaire<br>Emilie ❤️</h1>
+      <p class="subtitle" id="subtitle">J’ai une petite surprise pour toi mon amour.</p>
+      <div class="envelope-area shake" id="envelopeArea" aria-label="Ouvrir l'enveloppe" role="button" tabindex="0">
+        <div class="envelope"><div class="env-back"></div><div class="flap"></div><div class="env-left"></div><div class="env-right"></div><div class="env-front"></div><div class="seal">♥</div></div>
+        <div class="click-text">💌 Appuie sur l’enveloppe 💌</div>
+      </div>
+      <div class="hint" id="hint"><span>↓</span><br>elle tremble parce qu’elle a un truc à te dire</div>
+    </div>
+  </main>
+
+  <div class="big-photo" id="bigPhoto"><div class="photo-card" id="photoCard"><img id="photoImg" src="" alt="Souvenir"><div class="caption" id="photoCaption"></div></div><div class="tap">Appuie sur la photo pour continuer ❤️</div></div>
+
+  <section class="letter-paper" id="letterPaper">
+    <h2>Pour toi ❤️</h2>
+    <div id="typedArea"></div>
+    <div class="final" id="final">Tu es la plus belle chose qui me soit arrivée ❤️</div>
+    <div class="ending-photo" id="endingPhoto">
+      <img src="cafe.jpeg" alt="Ton homme idéal">
+      <p>Ton homme idéal</p>
+    </div>
+    <button class="replay" id="replayBtn" type="button">Revoir notre histoire ❤️</button>
+  </section>
+
+  <audio id="music" preload="auto" loop playsinline>
+    <source src="my-way.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicUnlock" type="button" style="display:none;position:fixed;z-index:9999;left:50%;bottom:22px;transform:translateX(-50%);padding:13px 20px;border:0;border-radius:999px;background:#b62d5c;color:white;font-weight:bold;box-shadow:0 14px 35px rgba(80,20,45,.25);">
+    Appuie pour activer la musique
+  </button>
+
+  <script>
+    const hearts=document.getElementById('hearts');for(let i=0;i<38;i++){const h=document.createElement('div');h.className='heart';h.textContent=['❤️','💕','💗','♥'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.animationDuration=(6+Math.random()*8)+'s';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(14+Math.random()*26)+'px';hearts.appendChild(h)}
+    const env=document.getElementById('envelopeArea'),paper=document.getElementById('letterPaper'),hint=document.getElementById('hint'),title=document.getElementById('title'),subtitle=document.getElementById('subtitle');
+    const overlay=document.getElementById('bigPhoto'),card=document.getElementById('photoCard'),photoImg=document.getElementById('photoImg'),photoCaption=document.getElementById('photoCaption');
+    const photos=[
+      {src:'piscine.jpeg',cap:'Aussi fraîche que la piscine',rot:'-3deg',position:'center 35%'},
+      {src:'visage.jpeg',cap:'Le regard le plus envoûtant',rot:'2deg',position:'center center'},
+      {src:'miroir.jpeg',cap:'Parfait est le visage',rot:'-2deg',position:'center center'},
+      {src:'soleil.jpeg',cap:'Ma photo préférée',rot:'3deg',position:'center center'},
+      {src:'maya.jpeg',cap:'MAYAAAAAA',rot:'-2deg',position:'center center'},
+      {src:'lunettes.jpeg',cap:'Stylée est la femme',rot:'2deg',position:'center center'},
+      {src:'premiere-photo.jpeg',cap:'Notre première photo',rot:'-3deg',position:'center center'}
+    ];let step=-1,started=false;
+    const paragraphs=[
+      'Joyeux anniversaire mon amour ❤️',
+
+      'Aujourd’hui est un jour spécial pour une femme spéciale. J’avais envie de te dire à quel point tu comptes pour moi.',
+
+      'Quand tu es entrée dans ma vie, c’était vraiment la chose la plus inattendue qui puisse m’arriver. Franchement, je ne m’attendais pas du tout à rencontrer quelqu’un comme toi, et encore moins à tomber amoureux. Pourtant aujourd’hui, je peux dire que c’est la plus belle chose qui me soit arrivée.',
+
+      'Tu m’apportes du bonheur, du soutien, des sourires même dans les journées compliquées. Avec toi, tout paraît plus simple et plus beau.',
+
+      'Je suis tellement fier de toi, de la personne que tu es et surtout de la personne que tu es en train de devenir. Je vois tous les efforts que tu fais, tout le courage que tu as même quand tu doutes de toi. Tu es une femme incroyable et j’espère que tu réaliseras un jour à quel point tu peux être forte et admirable.',
+
+      'J’aime ton sourire, ta façon d’être, ton cœur, même tes petits défauts qui te rendent unique. J’aime tous les moments qu’on partage ensemble et tous ceux qui nous attendent encore.',
+
+      'Je te promets que je serai toujours là pour toi, dans les bons moments comme dans les plus difficiles.',
+
+      'Je t’aime plus que les mots peuvent le dire. ❤️',
+
+      'Ton amoureux. 💕'
+    ];
+    function showPhoto(i){photoImg.src=photos[i].src;photoCaption.textContent=photos[i].cap;photoImg.style.objectPosition=photos[i].position;card.style.setProperty('--rot',photos[i].rot);overlay.classList.remove('leave');overlay.classList.add('show')}
+    function nextPhoto(){if(step<photos.length-1){step++;showPhoto(step)}else{overlay.classList.add('leave');setTimeout(()=>{overlay.classList.remove('show','leave');showPaper()},430)}}
+    function startMusic(){
+      const music=document.getElementById('music');
+      const unlock=document.getElementById('musicUnlock');
+      if(!music) return;
+      music.volume=0.85;
+      music.muted=false;
+      music.currentTime = music.currentTime || 0;
+      const playPromise=music.play();
+      if(playPromise && typeof playPromise.catch==='function'){
+        playPromise.then(()=>{
+          if(unlock) unlock.style.display='none';
+        }).catch(()=>{
+          if(unlock) unlock.style.display='block';
+        });
+      }
+    }
+    function openSurprise(){if(started)return;started=true;startMusic();const music=document.getElementById('music');music.volume=0.7;music.play().catch(err=>console.log(err));env.classList.remove('shake');env.classList.add('open');hint.style.opacity='0';title.classList.add('hidden-title');subtitle.classList.add('hidden-title');setTimeout(()=>nextPhoto(),900)}
+    function showPaper(){paper.classList.add('show');setTimeout(typeAll,1200)}
+    function typeText(el,text,cb){let i=0;function tick(){el.textContent=text.slice(0,i++);paper.scrollTop=paper.scrollHeight;if(i<=text.length){setTimeout(tick,24)}else{cb&&setTimeout(cb,350)}}tick()}
+    function typeAll(){const area=document.getElementById('typedArea');let i=0;function add(){if(i>=paragraphs.length){document.getElementById('final').classList.add('show');document.getElementById('endingPhoto').classList.add('show');document.getElementById('replayBtn').classList.add('show');return}const el=document.createElement(i===paragraphs.length-1?'div':'p');el.className=i===paragraphs.length-1?'signature':'typed';area.appendChild(el);typeText(el,paragraphs[i],()=>{i++;add()})}add()}
+    env.addEventListener('click',openSurprise);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSurprise()}});overlay.addEventListener('click',nextPhoto);document.getElementById('replayBtn').addEventListener('click',()=>location.reload());const unlockBtn=document.getElementById('musicUnlock');if(unlockBtn){unlockBtn.addEventListener('click',startMusic)}document.addEventListener('click',()=>{if(started)startMusic()},{once:true});document.addEventListener('touchstart',()=>{if(started)startMusic()},{once:true});
+  </script>
+</body>
+</html>
